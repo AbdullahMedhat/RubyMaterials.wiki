@@ -17,18 +17,9 @@
 * Classes
 
 ----------------------------
-Level 2 concepts
-* STL’s ( Queue - Stack - LL - CQueue)
-* STL’s ( Queue - Stack - LL - CQueue)
- 
-* Complexity
-* OOP VS FOP 
-* OOP Concepts 
-
-
-
+## Level 2
 * Advanced Array methods
-* Advanced hashs methods
+* Advanced hashes methods
 * Blocks, Lambda, Procs
 * OOP
   - classes and objects
@@ -36,13 +27,11 @@ Level 2 concepts
   - methods types
   - method override
   - operator override
-
-* Module
+* Modules
 * Multiple inheritances
 
 --------------------------
-
-Extra ruby
+## Extra ruby
 * Files
 * Fibers
 * threads
