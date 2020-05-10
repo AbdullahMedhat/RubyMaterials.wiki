@@ -1,4 +1,4 @@
-**# Ruby Content**
+# Ruby Content
 
 ## Level 1
 
