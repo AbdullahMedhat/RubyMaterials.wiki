@@ -1,41 +1,26 @@
-* Programming concepts, introduction
+**# Ruby Content**
 
-Level 1 concepts 
+## Level 1
+
 * What is terminal - GUI
 * puts & gets simple exercises
-* Initialization VS declaration
-* Variables types & Memory Addressing “ High level “ 
+* Variables Initialization VS declaration
+* Data types & Memory Addressing "High level"
 * What is conditional - Explanation of flowchart
-*  Arithmetic Operators & booleans
-* DRY ( introduction to loops )
+* Arithmetic Operators & booleans (comparison operations)
+* DRY (introduction to loops)
 * Arrays addressing - Indexing
 * What is refactoring? ( introduction to methods )
-* pass by value VS pass by reference(not exist in ruby)
-
-
-
-
-Ruby Content
-
-* puts & gets simple exercises
-* Variables & data types
-* Math calculations
-* if & else
-* booleans
-* Arithmetic Operators 
-* comparison operations
-
 * String and symbols methods
-* Symbols vs strings
-
-* Loops
-* Arrays + arrays methods
-* STL’s ( Queue - Stack - LL - CQueue - Hashes)
-* Hashes + hashes methods
-* Methods
+* Arrays methods
+* Hashes methods
+* Classes
 
 ----------------------------
-Level 2 concepts 
+Level 2 concepts
+* STL’s ( Queue - Stack - LL - CQueue)
+* STL’s ( Queue - Stack - LL - CQueue)
+ 
 * Complexity
 * OOP VS FOP 
 * OOP Concepts 
