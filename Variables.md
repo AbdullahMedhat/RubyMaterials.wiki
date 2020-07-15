@@ -6,8 +6,12 @@
 Computers can do what we can't do in a very accurate and fast way than our brains, but we can control it programmatically.
 
 ## Problem
-What if you told what the summation of 5 + 3?, you will say eight because you know the summation operation and you know the numbers(3,5).
-but what If told what the summation of 2 unknown numbers, you won't know the answer, you already know the summation operation but you don't know the numbers and this is a problem... and here's the solution.
+What if you told what the summation of 5 + 3? you will say eight because 
+- you know the summation operation
+- you know the numbers(3,5)
+- The numbers are easy to sum
+
+but what If asked you what is the summation of 2 unknown numbers, you won't know the answer, you already know the summation operation but you don't know the numbers and this is a problem... and here's the solution.
 
 ## Solution
 to solve the previous problem we will use 'variables'.
