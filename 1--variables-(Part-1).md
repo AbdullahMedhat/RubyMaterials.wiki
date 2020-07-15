@@ -32,3 +32,11 @@ summation_results = number1 + number2
 puts summation_results
 ```
 
+## exaplination
+
+- `puts 'Please enter the first number` we display a message to tell the user that you need to enter a number
+- `number1 = gets.chomp` we declare new variable called 'number1' to equal to the number the user will enter
+- we do the same for the second number
+- `summation_results = number1 + number2` first we sum number1 and number2 and then save the result in a new variable called 'summation_results'
+- `puts summation_results` we display the summtion results to the user
+
