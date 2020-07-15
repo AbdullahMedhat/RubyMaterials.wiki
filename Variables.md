@@ -6,7 +6,7 @@
 Computers can do what we can't do in a very accurate and fast way than our brains, but we can control it programmatically.
 
 ## Problem
-What if you told what the summation of 5 + 3?, you will say 8, because you know the summation operation and you know the numbers(3,5).
+What if you told what the summation of 5 + 3?, you will say eight because you know the summation operation and you know the numbers(3,5).
 but what If told what the summation of 2 unknown numbers, you won't know the answer, you already know the summation operation but you don't know the numbers and this is a problem... and here's the solution.
 
 ## Solution
@@ -18,10 +18,13 @@ so the previous problem we don't the numbers, so simply we can write a code rece
 we will declare 2 variables for example(number1 and number2) and we will tell the computer when you got any 2 numbers tell me the summation of it.
 
 ## example:
-`puts 'Please enter the first number'`
-`number1 = gets.chomp`
-`puts 'Please enter the second number'`
-`number2 = gets.chomp`
+```
+puts 'Please enter the first number'
+number1 = gets.chomp
+puts 'Please enter the second number'
+number2 = gets.chomp
 
-`sumtion_results = number1 + number2`
-`puts sumtion_results`
+summation_results = number1 + number2
+puts summation_results
+```
+
