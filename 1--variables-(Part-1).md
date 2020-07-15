@@ -21,7 +21,7 @@ so the previous problem we don't the numbers, so simply we can write a code rece
 
 we will declare 2 variables for example(number1 and number2) and we will tell the computer when you got any 2 numbers tell me the summation of it.
 
-## example:
+## example
 ```
 puts 'Please enter the first number'
 number1 = gets.chomp
