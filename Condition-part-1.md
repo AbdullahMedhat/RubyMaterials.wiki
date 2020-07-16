@@ -13,19 +13,21 @@ See, we needed to do an action depends on a condition for multiple scenarios
 ---
 
 ## Example
-let's make a small game, the user will have to guess an actor name from given names
+let's make a small game, the user will have to guess an actor name from given names, and the user win if he selected 'Will Smith'
 ```
 puts "please guess name from these names [Tom Hanks, Will Smith, Brad Pitt]"
 user_guess = gets.chomp
+
 if user_guess == 'Will Smith'
   puts 'You are lucky, your guess is true!'
 else
-   puts 'You are unlucky, try again!'
+  puts 'You are unlucky, try again!'
 end
 ```
 
 ## Explanation
-- `puts "please guess name from these names [Tom Hanks, Will Smith, Brad Pitt]"` we display a message to the user
--
--
--
+- `puts "please guess name from these names [Tom Hanks, Will Smith, Brad Pitt]"` we display a message to the user to understand that he/she should guess name from the given names 
+- `user_guess = gets.chomp` we declare new variable called 'user_guess' to hold the user input(the actor name)
+- `if user_guess == 'Will Smith'` if the user input equal to 'Will Smith' we display a message for winning `puts 'You are lucky, your guess is true!'`
+  
+- `else` Overwise if the user entered wrong name we display a message for losing `puts 'You are unlucky, try again!'`
