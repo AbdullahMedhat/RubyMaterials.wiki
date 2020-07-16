@@ -1,24 +1,41 @@
-# Let's deep more in 'variables'
-Variables save data as we said, here's the data types that variables can save
-  - Integer => any number not fractional  	
-  	ex: (9, 0, -3 , 100, -1)
+## Overview
+We mention condition when we have one or more situations, for example, you can say when if I wake up before 8 AM, I will drink coffee at home and if not I will drink the coffee at the office, so we have 2 scenarios here, let's try structure these in a good format
 
-  - Float => any number (fractional or not)
-  		ex: (3.2, -1.9, 0)
+```
+if "I wake up before 8AM" -> condition
+  "I will drink coffee at home" -> action
+else "if not" -> another condition
+  "I will drink coffee at the office" -> another action
+end
+```
 
-  - Char => any one character
-    ex: 'b', '.', '%', 'A', '5', 'C'
-
-  - String => any group of characters
-    ex: 'hello%5', 'anyCharactess', 'ruby'
-
-  - Boolean => true or false
-  		ex: true, false
-
-- you can name your variables anything you want but it always recommended to be descrptive and related to the value it will hold and here's some conditions you should know about variables
-  * variables names can't start with number or special charcter ex `1number, %varible`
-  * variables can store only one value in a time, and yes you can change it.
-
-## Variables in ruby
- - Ruby is a smart language so when you write `newVariable = 'string value'` the value will be auto-detected and know that variable `newVariable` type is string type.
+See, we needed to do an action depends on a condition for multiple scenarios
+Conditions in ruby have a code structure
+- `if condtion`
+- `  do action` this action will apply if the coniditon is true
+- `else`
+- `	do action` this action will apply if the condition is false
+- `end`
  
+---
+
+## Example
+let's make a small game, the user will have to guess an actor name from given names, and the user wins if he selected 'Will Smith'
+```
+puts "please guess name from these names [Tom Hanks, Will Smith, Brad Pitt]"
+user_guess = gets.chomp
+
+if user_guess == 'Will Smith'
+  puts 'You are lucky, your guess is true!'
+else
+  puts 'You are unlucky, try again!'
+end
+```
+
+## Explanation
+- `puts "please guess name from these names [Tom Hanks, Will Smith, Brad Pitt]"` we display a message to the user to understand that he/she should guess name from the given names 
+- `user_guess = gets.chomp` we declare a new variable called 'user_guess' to hold the user input(the actor name)
+- `if user_guess == 'Will Smith'` if the user input equal to 'Will Smith' we display a message for winning `puts 'You are lucky, your guess is true!'`
+  
+- `else` Overwise if the user entered a wrong name we display a message for losing `puts 'You are unlucky, try again!'`
+- `end` we close the 'if condition' block code.
