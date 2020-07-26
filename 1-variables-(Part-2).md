@@ -20,5 +20,5 @@ variables save data as we said, here's the type of data that variables can save
   * variables can store only one value in a time, and yes you can change it.
 
 Variables in ruby
- - Ruby is a smart language so when you write `newVariable = 'string value'` the value will be auto detected and know that variable `newVariable` typs is string type.
+ - Ruby is a smart language so when you write `newVariable = 'string value'` the value will be auto-detected and know that variable `newVariable` type which in this example string type.
  
