@@ -33,4 +33,4 @@ if the condition is true so will display information on how 'gold' reflects in t
 
 - Third `elsif user_color == 'green'` and Fourth `elsif user_color == 'blue'` conditions,  are the same as the second condition.
 
-- Last condition `else`,\ and this means if all previous conditions false, do the 'else' action, in other words, that means the user didn't enter a color of the given colors, or maybe entered any string, in this case, we need to notify the user there's something going wrong, in this case, we display a message `puts 'Try again with entering right the color name'`
+- Last condition `else` and this means if all previous conditions false, do the 'else' action, in other words, that means the user didn't enter a color of the given colors, or maybe entered any string, in this case, we need to notify the user there's something going wrong, in this case, we display a message `puts 'Try again with entering right the color name'`
