@@ -8,8 +8,15 @@ else "if not" -> another condition
   "I will drink coffee at the office" -> another action
 end
 ```
-See, we needed to do an action depends on a condition for multiple scenarios
 
+See, we needed to do an action depends on a condition for multiple scenarios
+Conditions in ruby have a code structure
+- `if condtion`
+- `  do action` this action will apply if the coniditon is true
+- `else`
+- `	do action` this action will apply if the condition is false
+- `end`
+ 
 ---
 
 ## Example
